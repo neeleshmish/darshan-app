@@ -1,0 +1,16 @@
+{
+  "name": "my-mern-app",
+  "version": "1.0.0",
+  "description": "A MERN stack application",
+  "main": "index.js",
+  "scripts": {
+    "client": "npm start --prefix client",
+    "server": "npm start --prefix server",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^6.0.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
